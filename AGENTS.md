@@ -149,3 +149,7 @@ the last) with `wait_seconds`, which sleeps on the monotonic clock via
 `ppoll` with SIGINT/SIGTERM blocked outside it, so a stop signal can't be
 missed. The pcap dumper is opened lazily (only after the first successful scan) so no
 empty/partial file is created if the very first scan fails outright.
+
+Document architectural decisions that are consequential or difficult to
+infer from the code. Explain why they were made, what constraints they
+impose and when relevant, their trade-offs. Remove obsolete decisions.
