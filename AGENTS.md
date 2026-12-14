@@ -2,6 +2,8 @@
 
 Guidance for AI coding agents working in this repository.
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 ## What this is
 
 `scandump` is a Linux command-line utility that triggers a Wi-Fi scan via the
